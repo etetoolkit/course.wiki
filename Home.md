@@ -1,12 +1,11 @@
-Welcome to the hands-on ETE practical course!
-
 # Course Presentation
+Welcome to the hands-on ETE Toolkit practical course!
 
-This document and the attached repository are intended to provide a practical guided tour over most important features in the ETE Toolkit. For this, we use a realistic scenario as a background, so all examples and exercises are motivated by biological questions that can be addressed from a phylogenomic point of view.
+This document and the attached repository are intended to provide a practical guided tour covering most important features in the ETE Toolkit. For this, we use a fake biological scenario as a background, so all examples and exercises are motivated by biological questions that can be addressed from a phylogenomic point of view.
 
-The full exercise is divided into several sections and subsections, each representing a biological question and covering different aspects of the ETE toolkit. A notebook with the code and commented solutions of each section is provided. 
+The full exercise is divided into several sections and subsections, each representing a common phylogenomic question and covering different aspects of the ETE toolkit. A notebook with the code and commented solutions of each section is provided. 
 
-Note that data used in this course is manually manipulated to ensure the expected results **Do not use it for real work!**
+IMPORTANT: Note that data used in this course is manually manipulated to ensure the expected results **Do not use it for real work!**
 
 # Full Exercise
 
